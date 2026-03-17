@@ -574,6 +574,16 @@ Expected final state: `"conversion_rate": 100.0` and all 8 leads at `"Opportunit
 
 ---
 
+## ✨ New V2 Features
+
+- **Agent Feedback Loops:** Self-correcting pipelines where Guardian agents bounce unqualified leads back to Hunters with score penalties.
+- **Professor Confidence Checks:** Automated content grading that flags low-confidence email drafts for human review.
+- **Human-in-the-Loop Approvals:** Dedicated CRM queues for manually approving or rejecting high-value, high-budget opportunities.
+- **Real-Time Context Injection (ET Markets):** Dynamic web scraping that injects real-time financial news headlines about target companies directly into the LLM context window.
+- **Pitch Video Demo Mode:** One-click environment staging, color-coded terminal readouts, live dashboard metrics, and autonomous 3-second cycle intervals for presentations.
+
+---
+
 ## 🗺️ Roadmap
 
 - [ ] Real Salesforce API integration (replacing simulation)
@@ -593,8 +603,9 @@ Built for **INNOVETEX** — 2026
 
 | Name | Role |
 |------|------|
-| Devesh | Backend Architecture + Agent Logic |
-| Thoufiq | Frontend Development + UI/UX |
+| Devesh Reddy | Main Project Lead & Backend Architecture |
+| M Tanusree Reddy | Frontend Development & UI/UX |
+| Nihal DR | Agent Logic & Swarm Optimization |
 
 ---
 
