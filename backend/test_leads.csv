@@ -1,0 +1,5 @@
+company,role,location,employees,budget
+Stark Industries,CTO,New York,5000,"$5,000,000"
+Wayne Enterprises,CEO,Gotham,10000,"$10,000,000"
+Acme Corp,Manager,Toon Town,50,"$100,000"
+Invalid Lead,No Role,No Loc,0,0

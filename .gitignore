@@ -1,0 +1,14 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend & Python
+.env
+__pycache__/
+*.pyc
+venv/
+nexus.db
+
+# OS Files
+.DS_Store
+*.log
